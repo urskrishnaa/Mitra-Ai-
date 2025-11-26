@@ -1,13 +1,5 @@
 # 🚀 Mitra AI – Your Personal ChatGPT-like Assistant  
 
-![Stars](https://img.shields.io/github/stars/Pankajgour12/Chatgpt_full_stack-?style=social)  
-
-![Forks](https://img.shields.io/github/forks/Pankajgour12/Chatgpt_full_stack-?style=social)  
-
-![Issues](https://img.shields.io/github/issues/Pankajgour12/Chatgpt_full_stack-)  
- 
-![Made with](https://img.shields.io/badge/Made%20with-❤️%20by%20Pankaj-blue)  
-
 ---
 
 ## 🌟 Introduction  
