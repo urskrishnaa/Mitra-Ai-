@@ -86,7 +86,7 @@ Database: Pinecone Vector DB + MongoDB
 
 Here’s a quick look at Mitra AI in action:
 
-<img width="1920" height="1020" alt="Mitra AI Screenshot 1" src="https://github.com/user-attachments/assets/d972a099-e318-463c-9619-931e869b630c" /> <img width="1920" height="1020" alt="Mitra AI Screenshot 2" src="https://github.com/user-attachments/assets/dd6566a1-985f-4613-896f-ee23d1c9280f" /> <img width="1920" height="1020" alt="Mitra AI Screenshot 3" src="https://github.com/user-attachments/assets/dff32dfa-1047-4255-9224-cb1c5bcf1c2a" />
+<img width="1920" height="1020" alt="Mitra AI Screenshot 1" src="https://github.com/user-attachments/assets/d972a099-e318-463c-9619-931e869b630c" /> <img width="1920" height="1020" alt="Mitra AI Screenshot 2" src="https://github.com/user-attachments/assets/dd6566a1-985f-4613-896f-ee23d1c9280f" /> 
 🙏 Acknowledgements
 
 Special thanks to:
